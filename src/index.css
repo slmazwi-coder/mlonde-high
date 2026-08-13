@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-school-red:   #003399;
+  --color-school-gold:  #F5C518;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html, body, #root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-[#FDF9EC] text-[#003399];
+  }
+
+  #root {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* Nav glass — red background */
+.glass-nav {
+  background: #003399;
+  border-bottom: 3px solid #F5C518;
+  @apply sticky top-0 z-50 w-full;
+}
+
+/* Primary button — gold on red */
+.btn-primary {
+  background: #003399;
+  color: #F5C518;
+  @apply px-6 py-2 font-semibold transition-colors;
+}
+.btn-primary:hover {
+  background: #002266;
+}
+
+/* Section title */
+.section-title {
+  @apply text-3xl font-bold mb-8 text-center;
+  color: #003399;
+}
+
+/* Card */
+.card {
+  background: #FFFBEF;
+  border: 1px solid #003399;
+  @apply p-6 shadow-sm hover:shadow-md transition-shadow;
+  border-radius: 0.75rem;
+}
+
+main {
+  width: 100%;
+  flex: 1;
+}

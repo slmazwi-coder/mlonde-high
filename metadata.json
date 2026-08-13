@@ -1,0 +1,7 @@
+{
+  "name": "Mlonde High School",
+  "description": "Mlonde HS is a public no-fee school in Mvutshini, Margate, KwaZulu-Natal. Education Is Empowerment.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
