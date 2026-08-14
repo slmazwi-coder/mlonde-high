@@ -67,8 +67,8 @@ export const AdminLogin = () => {
         </button>
 
         <div className="text-center mb-8">
-          <div className="w-16 h-16 bg-[#003399] rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-[#F5C518]">
-            <Lock className="text-[#F5C518]" size={28} />
+          <div className="w-16 h-16 bg-[#003399] rounded-full flex items-center justify-center mx-auto mb-4 border-2 border-[#FFFFFF]">
+            <Lock className="text-[#FFFFFF]" size={28} />
           </div>
           <h1 className="text-2xl font-bold text-white">Staff Portal</h1>
           <p className="text-gray-400 text-sm mt-1">Mlonde HS Administration</p>
@@ -93,7 +93,7 @@ export const AdminLogin = () => {
                   setUsername(e.target.value);
                   setError('');
                 }}
-                className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#F5C518] focus:border-transparent"
+                className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#FFFFFF] focus:border-transparent"
                 placeholder="e.g. principal"
                 autoFocus
               />
@@ -116,7 +116,7 @@ export const AdminLogin = () => {
                   }
                   setError('');
                 }}
-                className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#F5C518] focus:border-transparent"
+                className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#FFFFFF] focus:border-transparent"
                 placeholder={setupMode ? 'Create a password' : 'Enter your password'}
               />
               <button
@@ -140,7 +140,7 @@ export const AdminLogin = () => {
                   setConfirmPassword(e.target.value);
                   setError('');
                 }}
-                className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#F5C518] focus:border-transparent"
+                className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#FFFFFF] focus:border-transparent"
                 placeholder="Confirm your password"
               />
             </div>
@@ -150,7 +150,7 @@ export const AdminLogin = () => {
 
           <button
             type="submit"
-            className="w-full bg-[#003399] text-[#F5C518] py-3 rounded-xl font-bold hover:bg-[#002266] transition-colors"
+            className="w-full bg-[#003399] text-[#FFFFFF] py-3 rounded-xl font-bold hover:bg-[#002266] transition-colors"
           >
             {setupMode ? 'Create Password & Sign In' : 'Sign In'}
           </button>

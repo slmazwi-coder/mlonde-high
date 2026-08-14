@@ -2,7 +2,7 @@
 
 @theme {
   --color-school-red:   #003399;
-  --color-school-gold:  #F5C518;
+  --color-school-white: #FFFFFF;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -28,14 +28,14 @@
 /* Nav glass — red background */
 .glass-nav {
   background: #003399;
-  border-bottom: 3px solid #F5C518;
+  border-bottom: 3px solid #FFFFFF;
   @apply sticky top-0 z-50 w-full;
 }
 
-/* Primary button — gold on red */
+/* Primary button — white on red */
 .btn-primary {
   background: #003399;
-  color: #F5C518;
+  color: #FFFFFF;
   @apply px-6 py-2 font-semibold transition-colors;
 }
 .btn-primary:hover {

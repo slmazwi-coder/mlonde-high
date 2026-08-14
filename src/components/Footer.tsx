@@ -23,7 +23,7 @@ export const Footer = () => {
   }, []);
 
   return (
-    <footer className="pt-12 pb-8 w-full" style={ { background: '#003399', borderTop: '4px solid #F5C518' } }>
+    <footer className="pt-12 pb-8 w-full" style={ { background: '#003399', borderTop: '4px solid #FFFFFF' } }>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-10">
@@ -32,15 +32,15 @@ export const Footer = () => {
           <div className="sm:col-span-2 lg:col-span-1">
             <div className="flex items-center gap-3 mb-3">
               <div className="h-12 w-12 shrink-0 rounded-xl overflow-hidden shadow-lg"
-                style={ { background: '#F5C518', border: '2px solid #F5C518' } }>
+                style={ { background: '#FFFFFF', border: '2px solid #FFFFFF' } }>
                 <img src="/mlonde_logo.jpg" alt="Mlonde HS logo"
                   className="h-full w-full object-cover" />
               </div>
               <div>
-                <h3 className="text-base font-bold leading-tight" style={ { color: '#F5C518' } }>
+                <h3 className="text-base font-bold leading-tight" style={ { color: '#FFFFFF' } }>
                   Mlonde High School
                 </h3>
-                <p className="text-sm italic mt-0.5" style={ { color: 'rgba(245,197,24,0.65)' } }>
+                <p className="text-sm italic mt-0.5" style={ { color: 'rgba(255,255,255,0.65)' } }>
                   "Education Is Empowerment"
                 </p>
               </div>
@@ -49,13 +49,13 @@ export const Footer = () => {
             <div className="flex gap-3 mt-4">
               <a href="#" target="_blank" rel="noreferrer"
                 className="p-2 rounded-full transition-colors"
-                style={ { background: 'rgba(245,197,24,0.15)', color: '#F5C518' } }
+                style={ { background: 'rgba(255,255,255,0.15)', color: '#FFFFFF' } }
                 aria-label="Facebook">
                 <Facebook size={18} />
               </a>
               <a href="#" target="_blank" rel="noreferrer"
                 className="p-2 rounded-full transition-colors"
-                style={ { background: 'rgba(245,197,24,0.15)', color: '#F5C518' } }
+                style={ { background: 'rgba(255,255,255,0.15)', color: '#FFFFFF' } }
                 aria-label="TikTok">
                 <TikTokIcon size={18} />
               </a>
@@ -65,10 +65,10 @@ export const Footer = () => {
           {/* Col 2 — Contact */}
           <div>
             <h4 className="text-sm font-bold mb-4 pb-2 uppercase tracking-wide"
-              style={ { color: '#F5C518', borderBottom: '1px solid rgba(245,197,24,0.25)' } }>
+              style={ { color: '#FFFFFF', borderBottom: '1px solid rgba(255,255,255,0.25)' } }>
               Contact Us
             </h4>
-            <ul className="space-y-3 text-sm" style={ { color: 'rgba(245,197,24,0.8)' } }>
+            <ul className="space-y-3 text-sm" style={ { color: 'rgba(255,255,255,0.8)' } }>
               <li className="flex items-start gap-2">
                 <MapPin className="shrink-0 mt-0.5" size={16} />
                 <span className="whitespace-pre-line">{info.address}</span>
@@ -87,10 +87,10 @@ export const Footer = () => {
           {/* Col 3 — School Hours */}
           <div>
             <h4 className="text-sm font-bold mb-4 pb-2 uppercase tracking-wide"
-              style={ { color: '#F5C518', borderBottom: '1px solid rgba(245,197,24,0.25)' } }>
+              style={ { color: '#FFFFFF', borderBottom: '1px solid rgba(255,255,255,0.25)' } }>
               School Hours
             </h4>
-            <ul className="space-y-2 text-sm" style={ { color: 'rgba(245,197,24,0.8)' } }>
+            <ul className="space-y-2 text-sm" style={ { color: 'rgba(255,255,255,0.8)' } }>
               <li className="flex justify-between gap-4">
                 <span>Mon – Thu</span>
                 <span className="font-medium">{info.monThu}</span>
@@ -108,11 +108,11 @@ export const Footer = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-6 text-center text-xs" style={ { borderTop: '1px solid rgba(245,197,24,0.15)', color: 'rgba(245,197,24,0.5)' } }>
+        <div className="pt-6 text-center text-xs" style={ { borderTop: '1px solid rgba(255,255,255,0.15)', color: 'rgba(255,255,255,0.5)' } }>
           <p>© {new Date().getFullYear()} Mlonde High School. All Rights Reserved.</p>
           <Link to="/admin/login"
             className="text-xs mt-2 inline-block transition-colors hover:opacity-80"
-            style={ { color: 'rgba(245,197,24,0.3)' } }>
+            style={ { color: 'rgba(255,255,255,0.3)' } }>
             Staff Portal
           </Link>
         </div>

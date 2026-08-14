@@ -19,7 +19,7 @@ School details:
 - Learners: 845
 - Educators: 27
 - Grades: Grade 8 to Grade 12 (GET + FET)
-- Colours: Primary blue #003399, white #FFFFFF, gold/yellow #F5C518
+- Colours: Primary blue #003399 and white #FFFFFF
 
 Website features and pages:
 - Home (/)

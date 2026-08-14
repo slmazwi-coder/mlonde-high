@@ -217,7 +217,7 @@ export function ChatbotWidget(props: { defaultOpen?: boolean }) {
           aria-label="School help desk chatbot"
         >
           {/* Header */}
-          <div className="flex items-center justify-between px-4 py-3 bg-[#F5C518] text-[#003399] shrink-0">
+          <div className="flex items-center justify-between px-4 py-3 bg-[#FFFFFF] text-[#003399] shrink-0">
             <div className="flex items-center gap-2.5 min-w-0">
               <div className="w-9 h-9 rounded-full bg-white/20 border border-white/30 flex items-center justify-center shrink-0">
                 <Sparkles size={16} />
@@ -285,7 +285,7 @@ export function ChatbotWidget(props: { defaultOpen?: boolean }) {
                 className={`flex items-end gap-1.5 ${m.role === 'user' ? 'flex-row-reverse' : 'flex-row'}`}
               >
                 {m.role === 'bot' && (
-                  <div className="w-6 h-6 rounded-full bg-[#F5C518] flex items-center justify-center shrink-0 mb-0.5 text-[#003399]">
+                  <div className="w-6 h-6 rounded-full bg-[#FFFFFF] flex items-center justify-center shrink-0 mb-0.5 text-[#003399]">
                     <Sparkles size={11} className="text-white" />
                   </div>
                 )}

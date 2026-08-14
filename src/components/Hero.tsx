@@ -56,7 +56,7 @@ export const Hero = () => {
             exit={ { opacity: 0, y: -8 } }
             transition={ { duration: 0.35 } }
             className="text-base md:text-lg font-medium tracking-widest uppercase"
-            style={ { color: 'rgba(245,197,24,0.85)' } }
+            style={ { color: 'rgba(255,255,255,0.85)' } }
           >
             {slide.caption}
           </motion.p>
@@ -76,7 +76,7 @@ export const Hero = () => {
             src="./mlonde_logo.jpg"
             alt="Mlonde HS crest"
             className="w-20 h-20 md:w-24 md:h-24 rounded-2xl object-cover shadow-2xl mx-auto bg-white"
-            style={ { border: '3px solid #F5C518' } }
+            style={ { border: '3px solid #FFFFFF' } }
             onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none'; }}
           />
         </motion.div>
@@ -86,7 +86,7 @@ export const Hero = () => {
           animate={ { opacity: 1, y: 0 } }
           transition={ { duration: 0.5, delay: 0.1 } }
           className="text-4xl md:text-6xl font-extrabold mb-3 uppercase tracking-wider"
-          style={ { color: '#F5C518' } }
+          style={ { color: '#FFFFFF' } }
         >
           Mlonde HS
         </motion.h1>
@@ -96,7 +96,7 @@ export const Hero = () => {
           animate={ { opacity: 1, y: 0 } }
           transition={ { duration: 0.5, delay: 0.18 } }
           className="text-base md:text-xl font-light italic mb-8"
-          style={ { color: 'rgba(245,197,24,0.8)' } }
+          style={ { color: 'rgba(255,255,255,0.8)' } }
         >
           "Education Is Empowerment"
         </motion.p>
@@ -109,13 +109,13 @@ export const Hero = () => {
         >
           <a href="/admissions"
             className="px-7 py-3 font-bold transition-all rounded-lg shadow-lg hover:shadow-xl hover:-translate-y-0.5"
-            style={ { background: '#F5C518', color: '#003399' } }
+            style={ { background: '#FFFFFF', color: '#003399' } }
           >
             Apply Now
           </a>
           <a href="/about"
             className="px-7 py-3 font-bold transition-all rounded-lg hover:-translate-y-0.5"
-            style={ { border: '2px solid #F5C518', color: '#F5C518', background: 'transparent' } }
+            style={ { border: '2px solid #FFFFFF', color: '#FFFFFF', background: 'transparent' } }
           >
             About Us
           </a>
@@ -126,7 +126,7 @@ export const Hero = () => {
       <button
         onClick={prev}
         className="absolute left-4 top-1/2 -translate-y-1/2 p-2 rounded-full z-20 transition-all hover:scale-110"
-        style={ { background: 'rgba(245,197,24,0.2)', color: '#F5C518' } }
+        style={ { background: 'rgba(255,255,255,0.2)', color: '#FFFFFF' } }
         aria-label="Previous"
       >
         <ChevronLeft size={32} />
@@ -134,7 +134,7 @@ export const Hero = () => {
       <button
         onClick={next}
         className="absolute right-4 top-1/2 -translate-y-1/2 p-2 rounded-full z-20 transition-all hover:scale-110"
-        style={ { background: 'rgba(245,197,24,0.2)', color: '#F5C518' } }
+        style={ { background: 'rgba(255,255,255,0.2)', color: '#FFFFFF' } }
         aria-label="Next"
       >
         <ChevronRight size={32} />
@@ -147,7 +147,7 @@ export const Hero = () => {
             key={i}
             onClick={() => setCurrentIndex(i)}
             className="h-2 w-2 rounded-full transition-all"
-            style={ { background: i === currentIndex ? '#F5C518' : 'rgba(245,197,24,0.3)' } }
+            style={ { background: i === currentIndex ? '#FFFFFF' : 'rgba(255,255,255,0.3)' } }
           />
         ))}
       </div>

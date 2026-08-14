@@ -20,16 +20,16 @@ export const Navbar = () => {
   const location = useLocation();
 
   return (
-    <nav className="w-full sticky top-0 z-50" style={ { background: '#003399', borderBottom: '3px solid #F5C518' } }>
+    <nav className="w-full sticky top-0 z-50" style={ { background: '#003399', borderBottom: '3px solid #FFFFFF' } }>
 
       {/* ── Top bar: Logo + School name + Student Portal ── */}
-      <div className="w-full" style={ { borderBottom: '1px solid rgba(245,197,24,0.3)' } }>
+      <div className="w-full" style={ { borderBottom: '1px solid rgba(255,255,255,0.3)' } }>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
 
             {/* Logo + Name */}
             <Link to="/" className="flex items-center gap-3 min-w-0 flex-1">
-              <div className="h-11 w-11 shrink-0 rounded-lg bg-white flex items-center justify-center overflow-hidden shadow-md" style={ { border: '2px solid #F5C518' } }>
+              <div className="h-11 w-11 shrink-0 rounded-lg bg-white flex items-center justify-center overflow-hidden shadow-md" style={ { border: '2px solid #FFFFFF' } }>
                 <img
                   src="/mlonde_logo.jpg"
                   alt="Mlonde HS logo"
@@ -37,13 +37,13 @@ export const Navbar = () => {
                 />
               </div>
               <div className="min-w-0">
-                <span className="md:hidden text-sm font-bold block leading-tight" style={ { color: '#F5C518' } }>
+                <span className="md:hidden text-sm font-bold block leading-tight" style={ { color: '#FFFFFF' } }>
                   Mlonde HS
                 </span>
                 <span className="hidden md:block text-base font-bold leading-tight" style={ { color: '#FFFFFF' } }>
                   Mlonde High School
                 </span>
-                <span className="text-xs font-semibold tracking-wide uppercase" style={ { color: 'rgba(245,197,24,0.7)' } }>
+                <span className="text-xs font-semibold tracking-wide uppercase" style={ { color: 'rgba(255,255,255,0.7)' } }>
                   Education Is Empowerment
                 </span>
               </div>
@@ -56,8 +56,8 @@ export const Navbar = () => {
                 className={cn(
                   'px-4 py-2 rounded-lg text-sm font-bold transition-colors inline-flex items-center gap-2',
                   location.pathname.startsWith('/student')
-                    ? 'text-[#003399] bg-[#F5C518]'
-                    : 'text-[#F5C518] border-2 border-[#F5C518] hover:bg-[#F5C518] hover:text-[#003399]'
+                    ? 'text-[#003399] bg-[#FFFFFF]'
+                    : 'text-[#FFFFFF] border-2 border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-[#003399]'
                 )}
               >
                 <User size={15} /> Student Portal
@@ -69,7 +69,7 @@ export const Navbar = () => {
               <button
                 onClick={() => setIsOpen(!isOpen)}
                 className="p-2"
-                style={ { color: '#F5C518' } }
+                style={ { color: '#FFFFFF' } }
                 aria-label="Open menu"
               >
                 {isOpen ? <X size={26} /> : <Menu size={26} />}
@@ -90,12 +90,12 @@ export const Navbar = () => {
                 className="px-3 py-2 rounded-md text-sm font-medium transition-colors whitespace-nowrap"
                 style={
                   location.pathname === link.path
-                    ? { color: '#003399', background: '#F5C518', fontWeight: 700 }
+                    ? { color: '#003399', background: '#FFFFFF', fontWeight: 700 }
                     : { color: '#FFFFFF' }
                 }
                 onMouseEnter={e => {
                   if (location.pathname !== link.path) {
-                    (e.target as HTMLElement).style.background = 'rgba(245,197,24,0.12)';
+                    (e.target as HTMLElement).style.background = 'rgba(255,255,255,0.12)';
                   }
                 }}
                 onMouseLeave={e => {
@@ -113,7 +113,7 @@ export const Navbar = () => {
 
       {/* ── Mobile dropdown ── */}
       {isOpen && (
-        <div className="md:hidden shadow-lg" style={ { background: '#003399', borderTop: '1px solid rgba(245,197,24,0.3)' } }>
+        <div className="md:hidden shadow-lg" style={ { background: '#003399', borderTop: '1px solid rgba(255,255,255,0.3)' } }>
           <div className="px-3 pt-2 pb-4 space-y-1">
             {navLinks.map((link) => (
               <Link
@@ -123,7 +123,7 @@ export const Navbar = () => {
                 className="flex items-center px-4 py-3 rounded-lg text-sm font-medium transition-colors"
                 style={
                   location.pathname === link.path
-                    ? { color: '#003399', background: '#F5C518', fontWeight: 700 }
+                    ? { color: '#003399', background: '#FFFFFF', fontWeight: 700 }
                     : { color: '#FFFFFF' }
                 }
               >
@@ -131,15 +131,15 @@ export const Navbar = () => {
               </Link>
             ))}
 
-            <div className="pt-2" style={ { borderTop: '1px solid rgba(245,197,24,0.3)' } }>
+            <div className="pt-2" style={ { borderTop: '1px solid rgba(255,255,255,0.3)' } }>
               <Link
                 to="/student/login"
                 onClick={() => setIsOpen(false)}
                 className="flex items-center gap-2 px-4 py-3 rounded-lg text-sm font-bold transition-colors"
                 style={
                   location.pathname.startsWith('/student')
-                    ? { color: '#003399', background: '#F5C518' }
-                    : { color: '#F5C518', background: 'rgba(245,197,24,0.1)' }
+                    ? { color: '#003399', background: '#FFFFFF' }
+                    : { color: '#FFFFFF', background: 'rgba(255,255,255,0.1)' }
                 }
               >
                 <User size={15} /> Student Portal

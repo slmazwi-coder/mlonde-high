@@ -53,7 +53,7 @@ export const Documents = () => {
           <a
             href="/assets/documents/application_form.pdf"
             download
-            className="inline-flex items-center gap-2 bg-[#F5C518] text-[#003399] px-5 py-2.5 rounded-xl font-bold hover:bg-white transition-colors shrink-0"
+            className="inline-flex items-center gap-2 bg-[#FFFFFF] text-[#003399] px-5 py-2.5 rounded-xl font-bold hover:bg-white transition-colors shrink-0"
           >
             <Download size={18} /> Download Form
           </a>

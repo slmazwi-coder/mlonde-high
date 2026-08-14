@@ -80,7 +80,7 @@ export const AdminLayout = () => {
                     e.currentTarget.style.display = 'none';
                   }}
                 />
-                <span className="text-[#F5C518]">Mlonde</span> Staff Portal
+                <span className="text-[#FFFFFF]">Mlonde</span> Staff Portal
               </Link>
 
               <div className="hidden lg:flex items-center gap-1.5 px-2 py-1 bg-green-500/10 border border-green-500/20 rounded-full text-[10px] font-bold text-green-400 uppercase tracking-tighter">
@@ -104,7 +104,7 @@ export const AdminLayout = () => {
                     to={tab.path}
                     className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
                       isActive
-                        ? 'bg-[#003399] text-[#F5C518]'
+                        ? 'bg-[#003399] text-[#FFFFFF]'
                         : 'text-gray-300 hover:bg-gray-700 hover:text-white'
                     }`}
                   >
@@ -133,7 +133,7 @@ export const AdminLayout = () => {
                 key={tab.path}
                 to={tab.path}
                 className={`flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs whitespace-nowrap font-medium ${
-                  isActive ? 'bg-[#003399] text-[#F5C518]' : 'text-gray-400 bg-gray-700'
+                  isActive ? 'bg-[#003399] text-[#FFFFFF]' : 'text-gray-400 bg-gray-700'
                 }`}
               >
                 <Icon size={14} />

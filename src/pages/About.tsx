@@ -70,7 +70,7 @@ export const About = () => {
               {/* Outer holder: rounded + gold frame all around */}
               <div
                 className="w-full rounded-3xl bg-[#003399] p-2 sm:p-3"
-                style={ { border: '4px solid #F5C518' } }
+                style={ { border: '4px solid #FFFFFF' } }
               >
                 {/* Inner holder: keeps the image nicely clipped on all corners */}
                 <div className="w-full rounded-2xl overflow-hidden shadow-xl" style={ { aspectRatio: '4/3' } }>
@@ -82,7 +82,7 @@ export const About = () => {
                       onError={() => setCampusFailed(true)}
                     />
                   ) : (
-                    <div className="w-full h-full bg-gradient-to-br from-[#003399] via-[#F5C518] to-[#003399] flex items-center justify-center">
+                    <div className="w-full h-full bg-gradient-to-br from-[#003399] via-[#FFFFFF] to-[#003399] flex items-center justify-center">
                       <div className="text-center text-white/70 px-6">
                         <div className="mx-auto mb-3 w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center border border-white/15">
                           <ImageIcon />
@@ -119,7 +119,7 @@ export const About = () => {
               {/* Principal Photo Column */}
               <div className="flex flex-col items-center justify-center bg-[#003399] p-8 md:p-10">
                 {/* Photo frame */}
-                <div className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-[#F5C518] shadow-xl mb-5">
+                <div className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-[#FFFFFF] shadow-xl mb-5">
                   {!principalFailed ? (
                     <img
                       src={principalImageUrl}
@@ -138,7 +138,7 @@ export const About = () => {
                 <h3 className="text-lg font-bold text-white text-center leading-tight">
                   Principal
                 </h3>
-                <p className="text-[#F5C518] text-sm font-semibold mt-1 text-center">
+                <p className="text-[#FFFFFF] text-sm font-semibold mt-1 text-center">
                   Principal
                 </p>
                 <p className="text-white/80 text-xs mt-1 text-center">039 314 4126</p>

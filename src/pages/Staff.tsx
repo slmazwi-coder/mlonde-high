@@ -72,7 +72,7 @@ const StaffCard = ({ member, activeCategory }: { member: StaffMember; activeCate
         {member.name}
       </h3>
       {positionLabel && (
-        <p className="text-xs font-semibold mt-1" style={ { color: '#F5C518' } }>
+        <p className="text-xs font-semibold mt-1" style={ { color: '#FFFFFF' } }>
           {positionLabel}
         </p>
       )}
@@ -131,7 +131,7 @@ export const Staff = () => {
           <h1 className="text-4xl font-extrabold tracking-tight mb-3" style={ { color: '#003399' } }>
             Our Staff
           </h1>
-          <div className="w-16 h-1 mx-auto rounded-full mb-4" style={ { background: '#F5C518' } } />
+          <div className="w-16 h-1 mx-auto rounded-full mb-4" style={ { background: '#FFFFFF' } } />
           <p className="text-gray-500 text-base max-w-2xl mx-auto">
             Staff profiles will be added soon. Please check back later.
           </p>
@@ -145,7 +145,7 @@ export const Staff = () => {
               onClick={() => setActiveCategory(cat)}
               style={
                 activeCategory === cat
-                  ? { background: '#F5C518', color: '#003399', border: '2px solid #F5C518', fontWeight: 700 }
+                  ? { background: '#FFFFFF', color: '#003399', border: '2px solid #FFFFFF', fontWeight: 700 }
                   : { background: '#FFFBEF', color: '#003399', border: '2px solid #003399' }
               }
               className="px-5 py-2 rounded-full text-sm font-semibold transition-all duration-200 hover:shadow-md"

@@ -303,7 +303,7 @@ export const Admissions = () => {
           <a
             href="/assets/documents/application_form.pdf"
             download
-            className="inline-flex items-center justify-center gap-2 shrink-0 bg-[#003399] text-[#F5C518] px-5 py-2.5 rounded-xl text-sm font-bold hover:bg-[#002266] transition-colors"
+            className="inline-flex items-center justify-center gap-2 shrink-0 bg-[#003399] text-[#FFFFFF] px-5 py-2.5 rounded-xl text-sm font-bold hover:bg-[#002266] transition-colors"
           >
             <Download size={18} /> Download Form
           </a>
